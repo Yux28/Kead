@@ -1,16 +1,8 @@
 proxies:
-- name: 🇸🇬 新加坡 | SGP
-  password: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  port: 443
-  server: bgsg1.hikigo.com
-  skip-cert-verify: true
-  sni: bgsg1.hikigo.com
-  type: trojan
-  udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇸🇬 新加坡 | SGP 3
+  name: SG_speednode_0148
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 8443
-  server: 13.212.176.115
+  server: 13.229.94.83
   type: ss
   udp: true

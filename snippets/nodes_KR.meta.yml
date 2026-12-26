@@ -1,29 +1,18 @@
 proxies:
-- name: 🇰🇷KR_1|2.9MB/s
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+- client-fingerprint: chrome
   name: 🇰🇷 韩国 | KOR
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  network: xhttp
   port: 443
-  server: 13.124.216.73
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | KOR 2
-  network: tcp
-  packet-encoding: xudp
-  port: 43118
   reality-opts:
-    public-key: p0crO-ZNRjb07T_GGy9JdkXTjei3-D9f6s2ZzCo2gx8
-    short-id: '!!str 1a70fe8d4b05'
-  server: dddz-4-z.473221.xyz
-  servername: v1-dy.ixigua.com
+    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
+    short-id: '!!str 466cbc3ae8aac71c'
+  server: 19636dx.pl15.hollins.pics
+  servername: 19636dx.pl15.hollins.pics
   tls: true
   type: vless
-  uuid: 5807f1c4-b50e-4ec0-8d01-274045da0da5
+  udp: true
+  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
+  xhttp-opts:
+    host: 19636dx.pl15.hollins.pics
+    mode: auto
+    path: /b8781628721c
